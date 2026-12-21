@@ -1,6 +1,5 @@
 //A callback is a function passed as an argument to another function, 
-// meant to be called later (often after some work finishes).
-
+// meant to be called later
 function firstfunction(name,callback){
 
     setTimeout(function(){
@@ -14,6 +13,8 @@ function secondfunction(name){
 
 
 }
+
+// argument passed to firstfunction is a callback function
 firstfunction("Saurabh",secondfunction);
 
 
