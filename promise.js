@@ -1,8 +1,7 @@
-//A Promise in JavaScript is an object that represents the eventual
-// completion (or failure) of an asynchronous operation and its resulting value.
-//Instead of handing a callback into a function up front, the function
-//  returns a Promise as a placeholder for work that is still in progress.
+//A Promise is an object representing a value that will be available in the future. It is always in one
+//of three states
 
+// 3 states of a Promise:
 //Pending	Initial state; the async work has not finished yet.
 //Fulfilled (resolved)	The operation succeeded and produced a value (triggers .then() / await).
 //Rejected	The operation failed with a reason/error (triggers .catch() / try...catch).
@@ -26,4 +25,6 @@ function secondfunction(name){
         secondfunction(name);
     }).catch((error)=>{
         console.error(error);
+    }).finally(()=>{
+        console.log("Promise is settled");
     });

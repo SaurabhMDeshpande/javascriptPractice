@@ -1,5 +1,12 @@
 //A callback is a function passed as an argument to another function, 
 // meant to be called later
+
+//sequence of execution
+// synchronus code
+//promises
+//timeout
+// 
+
 function firstfunction(name,callback){
 
     setTimeout(function(){
